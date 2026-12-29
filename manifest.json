@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "English Letter Captions",
+  "version": "2.0.0",
+  "description": "Shows captions and text in any language (Hindi, Urdu, Tamil, Bengali, Russian, Chinese...) in English letters on Udemy, YouTube and any website.",
+  "permissions": ["storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "English Letter Captions - click to turn ON/OFF" },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["vendor/any-ascii.js", "transliterate.js", "content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
