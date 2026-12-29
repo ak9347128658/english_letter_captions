@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>English Letter Captions test</title></head>
+<body style="font: 20px sans-serif; padding: 24px; line-height: 1.6">
+  <h2>Static text</h2>
+  <p>Hindi: आज हम Python सीखेंगे।</p>
+  <p>Urdu: آپ کیسے ہیں؟</p>
+  <p>Punjabi: ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?</p>
+  <p>Bengali: আমি তোমাকে ভালোবাসি</p>
+  <p>Gujarati: કેમ છો? મજામાં</p>
+  <p>Tamil: வணக்கம், எப்படி இருக்கீங்க?</p>
+  <p>Telugu: నమస్కారం, మీరు ఎలా ఉన్నారు?</p>
+  <p>Kannada: ನಮಸ್ಕಾರ, ಹೇಗಿದ್ದೀರಾ?</p>
+  <p>Malayalam: നമസ്കാരം, സുഖമാണോ?</p>
+  <p>Russian: Привет, как дела?</p>
+  <p>Chinese: 你好，世界。</p>
+  <p>Korean: 안녕하세요</p>
+  <p>Japanese: こんにちは</p>
+
+  <h2>Live caption (changes every 2 seconds)</h2>
+  <p id="live" style="background:#000;color:#fff;padding:8px">(fake caption appears here)</p>
+  <script>
+    const lines = [
+      'पहले हम function बनाते हैं',
+      'اب ہم اس کو چلا کر دیکھتے ہیں',
+      'இப்போது code எழுதலாம்',
+      'Теперь запустим программу'
+    ];
+    let i = 0;
+    setInterval(() => { document.getElementById('live').textContent = lines[i++ % lines.length]; }, 2000);
+  </script>
+</body>
+</html>
